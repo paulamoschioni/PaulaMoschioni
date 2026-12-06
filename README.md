@@ -118,7 +118,7 @@ education: 2º período de Ciência da Computação - PUC-MG
 
 <br>
 
----
+
 <div align="center">
 <div align="center">
 
