@@ -119,6 +119,29 @@ education: 2º período de Ciência da Computação - PUC-MG
 <br>
 
 ---
+<div align="center">
+
+### 🐀 [CodeRats — Plataforma gamificada de estudos](https://github.com/paulamoschioni/Code_Rats)
+
+<a href="https://github.com/paulamoschioni/Code_Rats">
+  <img src="https://raw.githubusercontent.com/paulamoschioni/Code_Rats/main/docs/images/banner.png" alt="CodeRats" width="85%">
+</a>
+
+Plataforma web que ajuda estudantes de TI a manter constância nos estudos de programação, com registro de sessões, gráficos de progresso, streaks, conquistas, amigos, grupos e rankings cooperativos. Projeto em grupo de TI II (PUC Minas) que passou por todo o processo de *Design Thinking*, da pesquisa com usuários ao site publicado.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![JSON Server](https://img.shields.io/badge/JSON_Server-000000?style=for-the-badge&logo=json&logoColor=white)
+
+[![Acessar o site](https://img.shields.io/badge/▶_Acessar_o_site-00FFFF?style=for-the-badge&labelColor=111827)](https://coderats-pucminas.onrender.com)
+[![Repositório](https://img.shields.io/badge/Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/paulamoschioni/Code_Rats)
+[![Vídeo](https://img.shields.io/badge/Vídeo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/JrrsWN8La54)
+
+</div>
+
+<br>
 
 ## 💭 Pensamento do Dia
 
