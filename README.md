@@ -102,7 +102,16 @@ education: 2º período de Ciência da Computação - PUC-MG
 
 
 ## 🚀 Projetos em Destaque
+<div align="center">
 
+###  [Liga Pokémon — Consultas SQL](https://github.com/paulamoschioni/pokemon-database)
+
+70 consultas em PostgreSQL sobre um banco de treinadores, capturas, golpes e torneios Pokémon — de filtros simples a divisão relacional, `ROLLUP` e `INSERT`/`UPDATE`/`DELETE`.
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-orange?style=for-the-badge)
+
+</div>
 
 
 </div>
